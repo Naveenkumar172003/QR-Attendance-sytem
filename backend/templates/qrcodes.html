@@ -1,0 +1,16 @@
+<!-- templates/qrcodes.html -->
+<!DOCTYPE html>
+<html>
+<head>
+    <title>QR Codes</title>
+</head>
+<body>
+    <h1>Available QR Codes</h1>
+    {% for file in files %}
+        <div>
+            <p>{{ file }}</p>
+            <img src="{{ url_for('static', filename='qrcodes/' + file) }}" width="200">
+        </div>
+    {% endfor %}
+</body>
+</html>
